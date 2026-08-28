@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "type": "WatchEvent",
+    "repo": {
+      "name": "microsoft/vscode",
+      "url": "https://github.com/microsoft/vscode",
+      "description": "Visual Studio Code is a code editor redefined and optimized for building and debugging modern web and cloud applications.",
+      "language": "TypeScript",
+      "stars": 173000
+    },
+    "starred_at": "2026-08-18"
+  },
+  {
+    "id": 2,
+    "type": "WatchEvent",
+    "repo": {
+      "name": "vercel/next.js",
+      "url": "https://github.com/vercel/next.js",
+      "description": "The React framework for the web, with all the tools you need to build fast, production-ready applications.",
+      "language": "JavaScript",
+      "stars": 132000
+    },
+    "starred_at": "2026-08-04"
+  },
+  {
+    "id": 3,
+    "type": "WatchEvent",
+    "repo": {
+      "name": "public-apis/public-apis",
+      "url": "https://github.com/public-apis/public-apis",
+      "description": "A collective list of free APIs for use in software and web development.",
+      "language": "Python",
+      "stars": 36500
+    },
+    "starred_at": "2026-07-22"
+  },
+  {
+    "id": 4,
+    "type": "WatchEvent",
+    "repo": {
+      "name": "astral-sh/uv",
+      "url": "https://github.com/astral-sh/uv",
+      "description": "An extremely fast Python package and project manager, written in Rust.",
+      "language": "Rust",
+      "stars": 68000
+    },
+    "starred_at": "2026-07-09"
+  }
+]
